@@ -1,6 +1,7 @@
-const API_KEY = 'b91081cc-4b7e-48f5-81a4-826daab73d20'
-const headers = {
-    'api-key': API_KEY
+const API_KEY = import.meta.env.VITE_API_KEY;
+const headers: HeadersInit = {}
+if (API_KEY) {
+    headers['api-key'] = API_KEY
 }
 
 export const getTrackById = (trackId: string) => {
