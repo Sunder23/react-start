@@ -1,5 +1,4 @@
 import type {Track} from "../dal/types.ts";
-import type {CSSProperties} from "react";
 import style from './TrackItem.module.css'
 import clsx from "clsx";
 type TrackItemProps = {
